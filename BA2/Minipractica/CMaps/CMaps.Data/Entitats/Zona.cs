@@ -6,7 +6,7 @@ namespace Minipractica.Entitats;
 public class Zona
 {
     [Key]
-    public int ZonaId { get; set; }
+    public int IdZona { get; set; }
     [StringLength(80)]
     public string Nom { get; set; }
     

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CMaps")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10212d4a197a6123c003fde5c3cf7cdc88188e8c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f7c61f04b2cb50977ac5e6bf663d0bcc359f70e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("CMaps")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CMaps")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

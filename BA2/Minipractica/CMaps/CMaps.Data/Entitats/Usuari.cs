@@ -7,7 +7,7 @@ namespace Minipractica.Entitats;
     public class Usuari
     {
         [Key]
-        public int IdUsuari { get; set; }
+        public int UsuariID { get; set; }
         
         [MinLength(3), StringLength(30, MinimumLength = 3)]
         // ¿Cómo hago que esto sea único?

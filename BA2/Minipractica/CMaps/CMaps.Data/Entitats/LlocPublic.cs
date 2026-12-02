@@ -7,7 +7,7 @@ namespace Minipractica.Entitats;
 public class LlocPublic
 {
     [Key]
-    public int LlocId { get; set; }
+    public int LlocID { get; set; }
     
     [StringLength(80, MinimumLength = 3)]
     public string Nom { get; set; }
@@ -15,7 +15,7 @@ public class LlocPublic
     [StringLength(200)]
     public string Adreca { get; set;  }
     
-    public TipusZona Tipus { get; set; }
+    public TipusLloc Tipus { get; set; }
     
     public bool EsGratuit { get; set; }
     

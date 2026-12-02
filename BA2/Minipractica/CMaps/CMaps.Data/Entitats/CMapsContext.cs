@@ -46,9 +46,16 @@ public class CMapsContext : DbContext
         modelBuilder.Entity<Ressenya>()
             .HasIndex(r => new { r.UsuariId , r.LlocId}) 
             // El "new {*}" crea un objeto anónimo para agrupar varias propiedades
-            
-            
     .IsUnique();
+
+        modelBuilder.Entity<LlocPublic>()
+            .Property(lp => lp.Preu)
+            .HasPrecision(4, 2);
+        
+        modelBuilder.Entity<Ressenya>()
+            .HasIndex(r => new { r.UsuariId, r.LlocId })
+            .IsUnique();
+
 
         
         
