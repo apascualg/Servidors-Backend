@@ -16,10 +16,13 @@ namespace Minipractica.Entitats;
         [EmailAddress, StringLength(100)]
         public string Email { get; set; }
         
-        public string DataRegistre { get; set; }
+        public DateTime DataRegistre { get; set; }
         
         [DefaultValue(0)]
         public int Karma { get; set; }
+        
+        public virtual List<LlocPublic> LlocsCreats { get; set; } = new();
+        public virtual List<Ressenya> Ressenyes { get; set; } = new();
 
 
         // Como es una relación 1-N, la parte del N tiene la <Castillo>.
