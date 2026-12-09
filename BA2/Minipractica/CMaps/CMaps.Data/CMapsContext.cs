@@ -4,6 +4,8 @@ using Minipractica.Entitats;
 
 namespace Minipractica.CMaps.Data.Entitats;
 
+
+
 public class CMapsContext : DbContext
 {
     public static string RutaSqlite => Path.Combine(
@@ -11,7 +13,7 @@ public class CMapsContext : DbContext
         "CMaps.db");
 
     
-    public DbSet<LlocPublic> LlocsPublics { get; set; }
+    public DbSet<LlocPublic> Llocs { get; set; }
     public DbSet<Usuari> Usuaris { get; set; }
     public DbSet<Ressenya> Ressenyes { get; set; }
     public DbSet<Zona> Zones { get; set; }
@@ -27,12 +29,8 @@ public class CMapsContext : DbContext
         if (!optionsBuilder.IsConfigured)
         {
             optionsBuilder
-                // OPCIÓ A: SQLite (no cal instal·lar res)
-                .UseSqlite(@"Data Source=escola.db")
-                // OPCIÓ B: SQL Server LocalDB (comenta la línia de dalt i descomenta aquesta)
-                // .UseSqlServer(@"Server=(localdb)\mssqllocaldb;Database=EscolaEF;Trusted_Connection=True;")
-                //Activar modo Lazy Loading
-                .UseLazyLoadingProxies();
+                .UseSqlite($"Data Source={RutaSqlite}")
+                .UseLazyLoadingProxies(); 
         }
     }
 
@@ -41,6 +39,13 @@ public class CMapsContext : DbContext
 
         //FLUENT API
 
+
+        modelBuilder.Entity<Zona>()
+            .HasOne(z => z.ZonaPare)
+            .WithMany(z => z.Subzones)
+            .HasForeignKey(z => z.IdZonaPare)
+            .OnDelete(DeleteBehavior.Restrict);
+        
         modelBuilder.Entity<Usuari>() //Entity es tabla
             .HasIndex(u => u.NomUsuari) //property es columna
             // En algunos casos se pone .HasIndex y en otros se pone .Property
@@ -54,19 +59,36 @@ public class CMapsContext : DbContext
         modelBuilder.Entity<Ressenya>()
             .HasIndex(r => new { r.UsuariId , r.LlocId}) 
             // El "new {*}" crea un objeto anónimo para agrupar varias propiedades
-    .IsUnique();
+        .IsUnique();
 
         modelBuilder.Entity<LlocPublic>()
             .Property(lp => lp.Preu)
             .HasPrecision(4, 2);
         
+        // CONVERSIÓN DE ENUM A STRING
+        modelBuilder.Entity<Zona>()
+            .Property(z => z.Tipus)
+            .HasConversion<string>();
+        
+        modelBuilder.Entity<Zona>()
+            .Property(z => z.Tipus)
+            .HasConversion<string>();
+        
+        modelBuilder.Entity<LlocPublic>()
+            .Property(l => l.Tipus)
+            .HasConversion<string>();
+        
+        modelBuilder.Entity<LlocPublic>()
+            .Property(l => l.Estat)
+            .HasConversion<string>();
         modelBuilder.Entity<Ressenya>()
-            .HasIndex(r => new { r.UsuariId, r.LlocId })
-            .IsUnique();
-
-        modelBuilder.Entity<Geo>()
-            .HasIndex(r => new { r.Latitud, r.Longitud })
-            .IsUnique();
+            .HasOne(r => r.Usuari)
+            .WithMany(u => u.Ressenyes)
+            .HasForeignKey(r => r.UsuariId)
+            .OnDelete(DeleteBehavior.Restrict);
+        
+        modelBuilder.Entity<LlocPublic>()
+            .HasIndex(l => new { l.Latitud, l.Longitud });
 
 
         
@@ -74,4 +96,6 @@ public class CMapsContext : DbContext
         
         base.OnModelCreating(modelBuilder);
     }
+    public CMapsContext() { }
+    public CMapsContext(DbContextOptions<CMapsContext> options) : base(options) { }
 }
