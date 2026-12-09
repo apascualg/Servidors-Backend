@@ -21,7 +21,6 @@
 
     <ItemGroup>
       <Folder Include="CMaps.api\Controllers\Dtos\" />
-      <Folder Include="CMaps.Data\" />
       <Folder Include="CMaps.slnx\" />
     </ItemGroup>
 
