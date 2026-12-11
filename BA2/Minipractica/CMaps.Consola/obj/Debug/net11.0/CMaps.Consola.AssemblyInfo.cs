@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CMaps.Consola")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6745c48c7e93dbf9d3569e198d73cab26fce19c4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfadd21ebd2ab65efba66cc7907041a4165b24da")]
 [assembly: System.Reflection.AssemblyProductAttribute("CMaps.Consola")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CMaps.Consola")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,14 @@
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\bin\Debug\net11.0\CMaps.Data.deps.json
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\bin\Debug\net11.0\CMaps.Data.dll
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\bin\Debug\net11.0\CMaps.Data.pdb
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.csproj.AssemblyReference.cache
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.AssemblyInfoInputs.cache
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.AssemblyInfo.cs
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.csproj.CoreCompileInputs.cache
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.sourcelink.json
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.dll
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\refint\CMaps.Data.dll
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.pdb
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\ref\CMaps.Data.dll
+C:\Users\apasc\Documents\GitHub\Servidors-Backend\BA2\Minipractica\CMaps.Data\obj\Debug\net11.0\CMaps.Data.csproj.Up2Date

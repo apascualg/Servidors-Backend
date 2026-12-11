@@ -1,23 +1,41 @@
+using System.Text.Json.Serialization;
+using Microsoft.AspNetCore.Mvc.ModelBinding.Metadata;
+using Minipractica.CMaps.Data.Entitats;
+using Minipractica.CMaps.Data.Serveis;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// Sense opcions: la configuració és a CMapsContext.OnConfiguring
+builder.Services.AddDbContext<CMapsContext>();
+builder.Services.AddScoped<LlocService>();
+builder.Services.AddScoped<RessenyaService>();
+builder.Services.AddScoped<ZonaService>();
+builder.Services.AddScoped<UsuariService>();
 
-builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+builder.Services.AddControllers(o => o.ModelMetadataDetailsProviders
+        .Add(new SystemTextJsonValidationMetadataProvider()))
+    .AddJsonOptions(o => o.JsonSerializerOptions.Converters
+        .Add(new JsonStringEnumConverter()));
+
+builder.Services.AddCors(o => o.AddPolicy("frontend", p => p
+    .WithOrigins("http://localhost:5173")
+    .AllowAnyHeader()
+    .AllowAnyMethod()));
+
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
+using (var scope = app.Services.CreateScope())
 {
-    app.MapOpenApi();
+    var ctx = scope.ServiceProvider
+        .GetRequiredService<CMapsContext>();
+    ctx.Database.EnsureCreated();   // BD + seed si no existeix
 }
 
-app.UseHttpsRedirection();
-
-app.UseAuthorization();
-
+app.UseSwagger();
+app.UseSwaggerUI();
+app.UseCors("frontend");
 app.MapControllers();
-
 app.Run();

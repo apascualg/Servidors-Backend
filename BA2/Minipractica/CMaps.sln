@@ -1,8 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # 
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CMaps", "CMaps\CMaps.csproj", "{AE22CEBD-71AA-4153-92DA-7CC059357ACE}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CMaps.Api", "CMaps.Api\CMaps.Api.csproj", "{34DC4FB9-C085-489B-937C-73E4E36B66E7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CMaps.Data", "CMaps.Data\CMaps.Data.csproj", "{CC96D99E-F7C0-4434-A9D7-71F2675149AD}"
@@ -19,18 +17,6 @@ Global
 		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Debug|x64.Build.0 = Debug|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Debug|x86.Build.0 = Debug|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Release|Any CPU.Build.0 = Release|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Release|x64.ActiveCfg = Release|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Release|x64.Build.0 = Release|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Release|x86.ActiveCfg = Release|Any CPU
-		{AE22CEBD-71AA-4153-92DA-7CC059357ACE}.Release|x86.Build.0 = Release|Any CPU
 		{34DC4FB9-C085-489B-937C-73E4E36B66E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{34DC4FB9-C085-489B-937C-73E4E36B66E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{34DC4FB9-C085-489B-937C-73E4E36B66E7}.Debug|x64.ActiveCfg = Debug|Any CPU
