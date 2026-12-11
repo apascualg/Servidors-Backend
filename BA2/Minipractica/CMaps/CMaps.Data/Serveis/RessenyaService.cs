@@ -41,6 +41,15 @@ public class RessenyaService (CMapsContext ctx)
             throw new DadesInvalidesException("Notas fuera de límites");
         }
         
+        r.LlocId = idLloc;
+        r.UsuariId = idUsuari;
+        r.Data = DateTime.UtcNow;
+        r.Usuari = u;
+        
+        // Estas 4 líneas se deben añadir.
+        // Cuando creamos la reseña, estos valen 0.
+        // Básicamente si no lo añadimos, al ejecutar el programa dará un error muy feo.
+        
         u.Karma += 2; // Añadimos el karma
         ctx.Ressenyes.Add(r); // Añadimos la reseña a la base de datos
         ctx.SaveChanges(); // Guardamos los cambios
