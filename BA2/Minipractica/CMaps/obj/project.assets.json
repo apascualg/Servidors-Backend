@@ -1704,31 +1704,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\ies\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\apasc\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\git\\Servidors-Backend\\BA2\\Minipractica\\CMaps\\CMaps.csproj",
+      "projectUniqueName": "C:\\Users\\apasc\\Documents\\GitHub\\Servidors-Backend\\BA2\\Minipractica\\CMaps\\CMaps.csproj",
       "projectName": "CMaps",
-      "projectPath": "D:\\git\\Servidors-Backend\\BA2\\Minipractica\\CMaps\\CMaps.csproj",
-      "packagesPath": "C:\\Users\\ies\\.nuget\\packages\\",
-      "outputPath": "D:\\git\\Servidors-Backend\\BA2\\Minipractica\\CMaps\\obj\\",
+      "projectPath": "C:\\Users\\apasc\\Documents\\GitHub\\Servidors-Backend\\BA2\\Minipractica\\CMaps\\CMaps.csproj",
+      "packagesPath": "C:\\Users\\apasc\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\apasc\\Documents\\GitHub\\Servidors-Backend\\BA2\\Minipractica\\CMaps\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\ies\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\apasc\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -1794,7 +1787,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Users\\apasc\\.dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",
