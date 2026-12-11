@@ -8,6 +8,8 @@ namespace Minipractica.CMaps.Data.Entitats;
 
 public class CMapsContext : DbContext
 {
+    
+    
     public static string RutaSqlite => Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),
         "CMaps.db");
@@ -93,7 +95,7 @@ public class CMapsContext : DbContext
 
         
         
-        
+        Seed.Aplicar(modelBuilder);
         base.OnModelCreating(modelBuilder);
     }
     public CMapsContext() { }
