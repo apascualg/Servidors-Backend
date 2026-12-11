@@ -779,6 +779,21 @@
         "build": {
           "buildTransitive/net8.0/_._": {}
         }
+      },
+      "CMaps.Data/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "11.0.0",
+          "Microsoft.EntityFrameworkCore.Proxies": "11.0.0",
+          "Microsoft.EntityFrameworkCore.Sqlite": "11.0.0"
+        },
+        "compile": {
+          "bin/placeholder/CMaps.Data.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CMaps.Data.dll": {}
+        }
       }
     }
   },
@@ -1692,10 +1707,16 @@
         "system.threading.ratelimiting.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "CMaps.Data/1.0.0": {
+      "type": "project",
+      "path": "../CMaps.Data/CMaps.Data.csproj",
+      "msbuildProject": "../CMaps.Data/CMaps.Data.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net11.0": [
+      "CMaps.Data >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 11.0.0",
       "Microsoft.EntityFrameworkCore.Proxies >= 11.0.0",
       "Microsoft.EntityFrameworkCore.SqlServer >= 11.0.0",
@@ -1728,7 +1749,11 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\apasc\\Documents\\GitHub\\Servidors-Backend\\BA2\\Minipractica\\CMaps.Data\\CMaps.Data.csproj": {
+              "projectPath": "C:\\Users\\apasc\\Documents\\GitHub\\Servidors-Backend\\BA2\\Minipractica\\CMaps.Data\\CMaps.Data.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

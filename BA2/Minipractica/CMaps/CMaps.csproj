@@ -24,4 +24,8 @@
       <Folder Include="CMaps.slnx\" />
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\CMaps.Data\CMaps.Data.csproj" />
+    </ItemGroup>
+
 </Project>
